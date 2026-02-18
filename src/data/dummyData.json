@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Harishkumar",
+    "email": "harishkuamr@gmail.com",
+    "age": 28,
+    "city": "chennai",
+    "phone": "+91 9876543210"
+  },
+  {
+    "id": 2,
+    "name": "lokesh",
+    "email": "lokesh@gmail.com",
+    "age": 28,
+    "city": "TVM",
+    "phone": "+91 9876543210"
+  },
+  {
+    "id": 3,
+    "name": "Ravi",
+    "email": "ravi@gmail.com",
+    "age": 25,
+    "city": "chennai",
+    "phone": "+91 9876543210"
+  },
+  {
+    "id": 4,
+    "name": " jeeva",
+    "email": "jeeva@gmail.com",
+    "age": 29,
+    "city": "keezhaparuthikudi",
+    "phone": "+91 9976543210"
+  },
+  {
+    "id": 5,
+    "name": "vijay",
+    "email": "vijay@gmail.com",
+    "age": 35,
+    "city": "madurai",
+    "phone": "+91 9976543210"
+  },
+  {
+    "id": 6,
+    "name": "siva",
+    "email": "siva@gmail.com",
+    "age": 27,
+    "city": "coimbatore",
+    "phone": "+91 9976543210"
+  },
+  {
+    "id": 7,
+    "name": "Akash",
+    "email": "akash@gmail.com",
+    "age": 28,
+    "city": "CDM",
+    "phone": "+91 9976543210"
+  },
+  {
+    "id": 8,
+    "name": "Raja",
+    "email": "raja@example.com",
+    "age": 26,
+    "city": "salem",
+    "phone": "+91 8934243210"
+  },
+  {
+    "id": 9,
+    "name": "Geetha",
+    "email": "geetha@gmail.com",
+    "age": 26,
+    "city": "coimbatore",
+    "phone": "+91 8934243210"
+  },
+  {
+    "id": 10,
+    "name": "Akash",
+    "email": "indira@gmail.com",
+    "age": 30,
+    "city": "Delhi",
+    "phone": "+91 8932343210"
+  },
+  {
+    "id": 11,
+    "name": "Farhan",
+    "email": "farhan@gmail.com",
+    "age": 24,
+    "city": "Delhi",
+    "phone": "+91 8932343210"
+  },
+  {
+    "id": 12,
+    "name": "Jaya",
+    "email": "jaya@gmail.com",
+    "age": 34,
+    "city": "thiruvananthapuram",
+    "phone": "+91 8932343210"
+  },
+  {
+    "id": 13,
+    "name": "Kavi",
+    "email": "kavi@gmail.com",
+    "age": 28,
+    "city": "thiruchirappalli",
+    "phone": "+91 8932343210"
+  },
+  {
+    "id": 14,
+    "name": "Lokesh",
+    "email": "lokesh@gmail.com",
+    "age": 29,
+    "city": "china",
+    "phone": "+91 7532343210"
+  },
+  {
+    "id": 15,
+    "name": "Mohan",
+    "email": "mohan@gmail.com",
+    "age": 36,
+    "city": "keezhakarai",
+    "phone": "+91 3932343210"
+  },
+  {
+    "id": 16,
+    "name": "siva",
+    "email": "siva@gmail.com",
+    "age": 36,
+    "city": "kailasam",
+    "phone": "+91 3932343210"
+  },
+  {
+    "id": 17,
+    "name": "Maina",
+    "email": "mina@gmail.com",
+    "age": 36,
+    "city": "kerala",
+    "phone": "+91 9432343210"
+  },
+  {
+    "id": 18,
+    "name": "charan",
+    "email": "charan@gmail.com",
+    "age": 36,
+    "city": "up",
+    "phone": "+91 3932343210"
+  },
+  {
+    "id": 19,
+    "name": "Krish",
+    "email": "krish@gmail.com",
+    "age": 36,
+    "city": "gokulam",
+    "phone": "+91 3932343210"
+  },
+  {
+    "id": 20,
+    "name": "radha",
+    "email": "radha@gmail.com",
+    "age": 38,
+    "city": "krishna",
+    "phone": "+91 759323432"
+  }
+]
